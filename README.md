@@ -55,6 +55,10 @@ Place and connect the following components:
 - Use the visualizer displays to measure:  
   - FWHM width of input and output pulses  
   - FWHM width of optical spectra  
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c24ccd0a-e817-4a23-81da-e94cbbc8ca5d" />
+
+<img width="1088" height="1446" alt="image" src="https://github.com/user-attachments/assets/206ee0b2-046d-42d2-92e8-4b3c1eb7c52a" />
+
 
 ---
 
