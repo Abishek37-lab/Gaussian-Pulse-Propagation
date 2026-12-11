@@ -59,7 +59,7 @@ Place and connect the following components:
 
 <img width="1088" height="1446" alt="image" src="https://github.com/user-attachments/assets/206ee0b2-046d-42d2-92e8-4b3c1eb7c52a" />
 
-
+ 
 ---
 
 ## Analysis
